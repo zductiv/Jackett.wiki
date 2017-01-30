@@ -26,11 +26,11 @@ Path| String| This is added to the link specified in the main block. i.e. browse
 Keywordsfilters| block| Can use the filterblock to remove special characters or words less than a certain number of letters to comply with the search on the tracker. i.e. dreamteam disallows queries with less than or equal to 3 letters, so this can remove them.
 Inputs| |
 Rows| Block| 
-Fields| Block|
+Fields| Block| Each of the rows of the search result has many fields that jackett needs information from. This block provides further filtering to get to each of those pieces of information.
 
 
 
-## Fields dictionary
+## Fields block
 Field | Description
 ------|-----------------------------
 download| Path to the download link. This can be either a magnet or torrent link path.
