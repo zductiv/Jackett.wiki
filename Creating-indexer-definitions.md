@@ -3,12 +3,14 @@ Jackett uses yaml definition files for adding new trackers.
 The main structure of the yaml file is as follows:
 Field | Type | Description
 ------|------|-----------------------
-Site| String | The site name.
-Settings| List | Available items within settings list include Name, Type, Label
+Site | String | The site name.
+Settings | List | Available items within settings list include Name, Type, Label
 Name | String | Name of the site
 Description | String | Short description of the site. i.e. "A music tracker".
 Type | String | Describes whether the site is public, private, or 
 Language| String| Describes the language used on the site. i.e. en-us, zn-cn, ru-ru, fr-fr, ru-mo
+
+
 Encoding| String| Describes the encoding used on the site. i.e. UTF-8, windows-1251 etc.
 Links| List| List of the available links to access the site. Thepiratebay for example uses https://thepiratebay.org/, https://thepiratesbay.pw/, https://tproxy.pro/.
 Caps| Block| The capabilities block outlines what modes of search are available for this site as well as translating the site specific categories into newznab categories. Search, tv-search, and movie-search are common. Refer to the [newsnab](https://github.com/nZEDb/nZEDb/blob/dev/docs/newznab_api_specification.txt) api specification for more information.
