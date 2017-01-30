@@ -1,10 +1,14 @@
 Jackett uses yaml definition files for adding new trackers.
 
 The main structure of the yaml file is as follows:
+
+## Main block
 Field | Type | Description
 ------|------|-----------------------
 Site | String | The site name.
 Settings | List | Available items within settings list include Name, Type, Label
+
+
 Name | String | Name of the site
 Description | String | Short description of the site. i.e. "A music tracker".
 Type | String | Describes whether the site is public, private, or 
