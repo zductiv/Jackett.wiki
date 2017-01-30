@@ -13,7 +13,6 @@ Type | String | Describes whether the site is public, private, or semi-private
 Language| String| Describes the language used on the site. i.e. en-us, zn-cn, ru-ru, fr-fr, ru-mo
 Encoding| String| Describes the encoding used on the site. i.e. UTF-8, windows-1251 etc.
 Links| List| List of the available links to access the site. Thepiratebay for example uses https://thepiratebay.org/, https://thepiratesbay.pw/, https://tproxy.pro/.
-
 Caps| Block| The capabilities block outlines what modes of search are available for this site as well as translating the site specific categories into newznab categories. Search, tv-search, and movie-search are common. Refer to the [newsnab](https://github.com/nZEDb/nZEDb/blob/dev/docs/newznab_api_specification.txt) api specification for more information.
 Login| Block| Required for private trackers for logging into account. Refer to the login block information below for more info.
 Ratio|Block| For private trackers. Ratio block will return your existing ratio on the tracker. Refer to the below.
