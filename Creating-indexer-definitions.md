@@ -7,10 +7,9 @@ Field | Type | Description
 ------|------|-----------------------
 Site | String | The site name.
 Settings | List | Available items within settings list include Name, Type, Label
-
-
 Name | String | Name of the site
 Description | String | Short description of the site. i.e. "A music tracker".
+
 Type | String | Describes whether the site is public, private, or 
 Language| String| Describes the language used on the site. i.e. en-us, zn-cn, ru-ru, fr-fr, ru-mo
 
